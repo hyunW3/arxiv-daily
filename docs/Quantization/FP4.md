@@ -1,8 +1,17 @@
 ### FP4
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-11-26**|**A-Train: Agentic End-to-End Optimization for Efficient ML Training**|Hao Mark Chen et.al.|[2611.35680v1](http://arxiv.org/abs/2611.35680v1)|-|
+|**2026-11-25**|**ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion**|Yingwei Song et.al.|[2611.35314v1](http://arxiv.org/abs/2611.35314v1)|[link](https://github.com/wrencanfly/ZenAttention)|
+|**2026-11-24**|**JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention**|Yulun Wu et.al.|[2611.33268v1](http://arxiv.org/abs/2611.33268v1)|-|
+|**2026-11-24**|**MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions**|Natalia Frumkin et.al.|[2611.32873v1](http://arxiv.org/abs/2611.32873v1)|-|
+|**2026-11-24**|**Fix How It Acts, Not How It Thinks: Surgical Fine-Tuning of Frontier LLMs**|Sandeep Singh Sandha et.al.|[2611.32064v1](http://arxiv.org/abs/2611.32064v1)|-|
+|**2026-11-24**|**DeCo-Attention: Decompose to Compensate for Low-Precision Attention**|Yuhang He et.al.|[2611.32035v1](http://arxiv.org/abs/2611.32035v1)|-|
+|**2026-11-23**|**Is 4 Bits Enough for EEG Sleep Staging? A Subject-Level Benchmark of MXFP4, NVFP4 and FP8**|Emese Batizi et.al.|[2611.31436v1](http://arxiv.org/abs/2611.31436v1)|-|
+|**2026-11-23**|**Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow and How to Fix Them**|Jian Zhang et.al.|[2611.30027v1](http://arxiv.org/abs/2611.30027v1)|[link](https://github.com/thomaszhang2661/kv4-hopper)|
+|**2026-11-21**|**SANA-Robot: Efficient World Action Model with Hybrid Memory**|Yuyang Zhao et.al.|[2611.28943v1](http://arxiv.org/abs/2611.28943v1)|-|
 |**2026-11-19**|**CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache**|Junyi Luo et.al.|[2611.26857v1](http://arxiv.org/abs/2611.26857v1)|-|
-|**2026-11-19**|**Beam Model Technical Report**| Reflection Team et.al.|[2611.26358v1](http://arxiv.org/abs/2611.26358v1)|-|
+|**2026-11-19**|<details><summary><b>Beam Model Technical Report</b></summary>Beam is a sparse Mixture-of-Experts language model optimized for coding, reasoning, and agentic workloads, using large-scale asynchronous reinforcement learning, long-context midtraining, quantization, and speculative decoding to deliver strong reasoning and safety with efficient inference.</details>| Reflection Team et.al.|[2611.26358v1](http://arxiv.org/abs/2611.26358v1)|[link](https://github.com/reflection-oss/cookbook)|
 |**2026-11-19**|**AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling**|Zechun Zhou et.al.|[2611.26106v1](http://arxiv.org/abs/2611.26106v1)|-|
 |**2026-11-19**|**VR-SparseQuant: Accurate FP4 Quantization with 2:4 Sparsity on Vera Rubin**|Samir Khaki et.al.|[2611.25717v1](http://arxiv.org/abs/2611.25717v1)|-|
 |**2026-11-18**|**Hardware Acceleration of Vision-Language-Action Models with Weight Precision Rising over the Flow Steps**|Robin Geens et.al.|[2611.24234v1](http://arxiv.org/abs/2611.24234v1)|-|
@@ -22,12 +31,3 @@
 |**2026-11-09**|**Planners Exploit Deterministic Error: Dithered Low-Bit World Models**|Yong Hwi Song et.al.|[2611.11780v1](http://arxiv.org/abs/2611.11780v1)|-|
 |**2026-11-07**|<details><summary><b>MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations</b></summary>MACaQ is an MXFP4 W4A4 post-training quantization method that quantizes each linear layer independently using online activation transforms and Hessian-aware refinement, reducing cost while preserving accuracy across language and diffusion models.</details>|Lorenz K. Muller et.al.|[2611.10649v2](http://arxiv.org/abs/2611.10649v2)|[link](https://github.com/huawei-csl/MACaQ)|
 |**2026-11-06**|**AutoEMatic: Runtime-Adaptive Mixed-Precision LLM Inference via Automatic Exponent-Mantissa Refinement**|Akshat Ramachandran et.al.|[2611.10165v1](http://arxiv.org/abs/2611.10165v1)|-|
-|**2026-11-06**|<details><summary><b>BitDecoding-FP4: Native FP4 KV Cache Decoding via Algorithm-System Co-Design</b></summary>BitDecoding-FP4 co-designs FP4 quantization and system optimizations to enable accurate, high-throughput long-context KV decoding for LLMs.</details>|Dayou Du et.al.|[2611.09825v1](http://arxiv.org/abs/2611.09825v1)|[link](https://github.com/OpenBitSys/BitDecoding-FP4)|
-|**2026-11-06**|**FOSCAR: Accelerating Decode Attention over 2- and 4-Bit KV Caches through Affine Folding**|Donglin Zhuang et.al.|[2611.09722v1](http://arxiv.org/abs/2611.09722v1)|[link](https://github.com/FutureMLS-Lab/FOSCAR)|
-|**2026-11-05**|**ResServe: Accurate and Efficient FP4 LLM Inference with Residue Compensation**|Shuo Rong et.al.|[2611.08713v1](http://arxiv.org/abs/2611.08713v1)|[link](https://github.com/ShawRong/resserve)|
-|**2026-11-03**|**FourSight: Stable FP4 RL Post-Training via Sequence Filtering and Sparse Channel Compensation**|Yining Wei et.al.|[2611.04887v1](http://arxiv.org/abs/2611.04887v1)|-|
-|**2026-11-03**|**Twice as Fast, Until It Isn't: Quantized Serving of Mid-Size Open LLMs**|Smit Kadvani et.al.|[2611.04380v1](http://arxiv.org/abs/2611.04380v1)|-|
-|**2026-11-03**|**Aligning Training and Rollout Policies for End-to-End FP4 RL on Mixture-of-Experts LLMs**|Hei Yi Mak et.al.|[2611.04376v2](http://arxiv.org/abs/2611.04376v2)|-|
-|**2026-11-03**|**FP4Quant: Efficient 4-Bit Communication Compression for Model-Parallel LLM Training**|Man Liu et.al.|[2611.04323v1](http://arxiv.org/abs/2611.04323v1)|-|
-|**2026-11-03**|**GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via CUDA Green Contexts**|Yong Li et.al.|[2611.04222v1](http://arxiv.org/abs/2611.04222v1)|-|
-|**2026-11-03**|**What Does 4-Bit Microscaling Cost a Wearable Activity Recognizer?**|Megan Healy et.al.|[2611.04185v1](http://arxiv.org/abs/2611.04185v1)|-|

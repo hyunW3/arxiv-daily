@@ -1,6 +1,7 @@
 ### Robot Safety
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-11-23**|**Trustworthy agentic lunar robotics: safety-constrained contingent planning with a foundation-model planner**|Bingqi Huang et.al.|[2611.30179v1](http://arxiv.org/abs/2611.30179v1)|-|
 |**2026-11-18**|**Assessing Vision-Language Models for Early Prediction of Unsafe Situations in Robotics**|Muhammad Farooq et.al.|[2611.24146v1](http://arxiv.org/abs/2611.24146v1)|-|
 |**2026-11-15**|**Cooperative Transport of Unknown Objects by Distributed Effort Regulation in Multi-agent Systems**|Tamzidul Mina et.al.|[2611.19731v1](http://arxiv.org/abs/2611.19731v1)|-|
 |**2026-11-13**|**Per-Agent-Safe Navigation of Globally Driven Robot Collectives via Affine Field Design**|Seunghwan Jang et.al.|[2611.17859v1](http://arxiv.org/abs/2611.17859v1)|-|
@@ -10,7 +11,7 @@
 |**2026-10-02**|**Lightweight and Resource-Efficient Perception for Robotic Guide Dogs**|Jinse Kwon et.al.|[2610.03187v2](http://arxiv.org/abs/2610.03187v2)|-|
 |**2026-09-30**|**Neuro-Symbolic Predicate Learning for Semantic Safe Robot Control**|Zihan Ye et.al.|[2609.39594v1](http://arxiv.org/abs/2609.39594v1)|-|
 |**2026-09-06**|**Rethinking Safety for Generalist Robots**|Rohan Sinha et.al.|[2609.06326v1](http://arxiv.org/abs/2609.06326v1)|-|
-|**2026-08-07**|**Representation Handoffs for OpenArm-Based Laboratory Mobile Manipulation**|Yang Shen et.al.|[2608.07154v1](http://arxiv.org/abs/2608.07154v1)|-|
+|**2026-08-07**|**Representation Handoffs for OpenArm-Based Laboratory Mobile Manipulation**|Yang Shen et.al.|[2608.07154v2](http://arxiv.org/abs/2608.07154v2)|-|
 |**2026-07-23**|**URF: A Unified Robot Control-Policy Framework for Stable Contact Aware Manipulation**|Jiyou Shin et.al.|[2607.20912v1](http://arxiv.org/abs/2607.20912v1)|-|
 |**2026-07-16**|**Risk-Aware Belief Control Barrier Functions over Random Finite Sets**|Shaohang Han et.al.|[2607.15016v1](http://arxiv.org/abs/2607.15016v1)|-|
 |**2026-07-08**|**Initiation Safety: A Missing Dimension in Generalist-Robot Safety**|Zhijin Meng et.al.|[2607.07420v2](http://arxiv.org/abs/2607.07420v2)|-|
@@ -30,5 +31,4 @@
 |**2026-02-12**|**Scene2Demo: Self-Evolving Embodied Data Generation via Object-Action Graph**|Xiang Liu et.al.|[2602.12065v3](http://arxiv.org/abs/2602.12065v3)|-|
 |**2026-02-11**|**SQ-CBF: Signed Distance Functions for Reliable Superquadric-Based Safety Filtering**|Haocheng Zhao et.al.|[2602.11049v2](http://arxiv.org/abs/2602.11049v2)|-|
 |**2026-02-03**|**Modular Safety Guardrails Are Necessary for Foundation-Model-Enabled Robots in the Real World**|Joonkyung Kim et.al.|[2602.04056v1](http://arxiv.org/abs/2602.04056v1)|-|
-|**2026-02-01**|<details><summary><b>SkySim: A ROS2-based Simulation Environment for Natural Language Control of Drone Swarms using Large Language Models</b></summary>SkySim presents a ROS2-based Gazebo simulation framework that enables natural language control of UAV swarms through LLM planning and APF-based safety enforcement, achieving real-time collision avoidance and scalability.</details>|Aditya Shibu et.al.|[2602.01226v1](http://arxiv.org/abs/2602.01226v1)|-|
 
