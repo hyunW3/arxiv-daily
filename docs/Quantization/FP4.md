@@ -1,6 +1,13 @@
 ### FP4
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-03**|**CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization**|Hongyaoxing Gu et.al.|[2612.04850v1](http://arxiv.org/abs/2612.04850v1)|-|
+|**2026-12-01**|**Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning**|Runguo Li et.al.|[2612.02058v1](http://arxiv.org/abs/2612.02058v1)|-|
+|**2026-12-01**|**NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes**|Deepali Kulkarni et.al.|[2612.01198v1](http://arxiv.org/abs/2612.01198v1)|-|
+|**2026-11-28**|**ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models**|Yingwei Song et.al.|[2611.39144v1](http://arxiv.org/abs/2611.39144v1)|[link](https://github.com/wrencanfly/ZenMargin)|
+|**2026-11-28**|**Reducing Memory Traffic in FP4 LLM Training**|Chandra Sekhar Mummidi et.al.|[2611.39032v1](http://arxiv.org/abs/2611.39032v1)|-|
+|**2026-11-28**|**BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization**|Weiye Yuan et.al.|[2611.38614v1](http://arxiv.org/abs/2611.38614v1)|-|
+|**2026-11-26**|**Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs**|Chengxi Liao et.al.|[2612.04377v1](http://arxiv.org/abs/2612.04377v1)|-|
 |**2026-11-26**|**A-Train: Agentic End-to-End Optimization for Efficient ML Training**|Hao Mark Chen et.al.|[2611.35680v1](http://arxiv.org/abs/2611.35680v1)|-|
 |**2026-11-25**|**ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion**|Yingwei Song et.al.|[2611.35314v1](http://arxiv.org/abs/2611.35314v1)|[link](https://github.com/wrencanfly/ZenAttention)|
 |**2026-11-24**|**JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention**|Yulun Wu et.al.|[2611.33268v1](http://arxiv.org/abs/2611.33268v1)|-|
@@ -8,7 +15,7 @@
 |**2026-11-24**|**Fix How It Acts, Not How It Thinks: Surgical Fine-Tuning of Frontier LLMs**|Sandeep Singh Sandha et.al.|[2611.32064v1](http://arxiv.org/abs/2611.32064v1)|-|
 |**2026-11-24**|**DeCo-Attention: Decompose to Compensate for Low-Precision Attention**|Yuhang He et.al.|[2611.32035v1](http://arxiv.org/abs/2611.32035v1)|-|
 |**2026-11-23**|**Is 4 Bits Enough for EEG Sleep Staging? A Subject-Level Benchmark of MXFP4, NVFP4 and FP8**|Emese Batizi et.al.|[2611.31436v1](http://arxiv.org/abs/2611.31436v1)|-|
-|**2026-11-23**|**Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow and How to Fix Them**|Jian Zhang et.al.|[2611.30027v1](http://arxiv.org/abs/2611.30027v1)|[link](https://github.com/thomaszhang2661/kv4-hopper)|
+|**2026-11-23**|<details><summary><b>Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware</b></summary>A 4-bit KV cache decode kernel for Hopper GPUs can outperform FP8 serving kernels by overlapping decoding and loading, increasing speed and cache capacity while maintaining acceptable accuracy.</details>|Jian Zhang et.al.|[2611.30027v2](http://arxiv.org/abs/2611.30027v2)|[link](https://github.com/thomaszhang2661/kv4-hopper)|
 |**2026-11-21**|**SANA-Robot: Efficient World Action Model with Hybrid Memory**|Yuyang Zhao et.al.|[2611.28943v1](http://arxiv.org/abs/2611.28943v1)|-|
 |**2026-11-19**|**CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache**|Junyi Luo et.al.|[2611.26857v1](http://arxiv.org/abs/2611.26857v1)|-|
 |**2026-11-19**|<details><summary><b>Beam Model Technical Report</b></summary>Beam is a sparse Mixture-of-Experts language model optimized for coding, reasoning, and agentic workloads, using large-scale asynchronous reinforcement learning, long-context midtraining, quantization, and speculative decoding to deliver strong reasoning and safety with efficient inference.</details>| Reflection Team et.al.|[2611.26358v1](http://arxiv.org/abs/2611.26358v1)|[link](https://github.com/reflection-oss/cookbook)|
@@ -24,10 +31,3 @@
 |**2026-11-15**|**Benchmarking LLM Inference on Desktop-Scale NVIDIA Grace Blackwell Clusters**|Kevin Bhimani et.al.|[2611.20289v1](http://arxiv.org/abs/2611.20289v1)|[link](https://github.com/kevinhbhimani/dgx-spark-llm-serving-benchmark)|
 |**2026-11-13**|**NVFP4-MLA: Unified FP4 KV-Cache Storage and Attention Computation for Multi-Head Latent Attention**|Chao Ni et.al.|[2611.18972v1](http://arxiv.org/abs/2611.18972v1)|-|
 |**2026-11-12**|**SoScale: Second-Order Scale Search for FP4 Quantization**|Pengxiang Zhao et.al.|[2611.16426v1](http://arxiv.org/abs/2611.16426v1)|-|
-|**2026-11-12**|<details><summary><b>Gradient-Guided Hardware-Native MIXFP4</b></summary>FlipQuant improves low-bit inference accuracy by learning per-MMA-tile binary choices between two 4-bit weight formats with minimal GEMM overhead.</details>|Jian-Jia Chen et.al.|[2611.18769v1](http://arxiv.org/abs/2611.18769v1)|[link](https://github.com/brian030128/flipquant)|
-|**2026-11-12**|**GC-MoE on SM120: Overlapping Expert-Parallel Token Dispatch with Warp-Level FP8xFP4 Block-Scaled MMA on Consumer Blackwell**|Yong Li et.al.|[2611.16219v1](http://arxiv.org/abs/2611.16219v1)|-|
-|**2026-11-11**|**The Noise Floor of a Quantization Comparison: Engine, restart, batch and kernel drift, measured against 8-bit and 4-bit effects in two decision models**|Aleks Blagojevich et.al.|[2611.15671v1](http://arxiv.org/abs/2611.15671v1)|[link](https://github.com/Level5Tech/clef-quant-bench)|
-|**2026-11-09**|**What the Loss Curve Misses: FP4 Pretraining Slows the Acquisition of Rare Facts**|Chang Lu et.al.|[2611.12832v1](http://arxiv.org/abs/2611.12832v1)|-|
-|**2026-11-09**|**Planners Exploit Deterministic Error: Dithered Low-Bit World Models**|Yong Hwi Song et.al.|[2611.11780v1](http://arxiv.org/abs/2611.11780v1)|-|
-|**2026-11-07**|<details><summary><b>MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations</b></summary>MACaQ is an MXFP4 W4A4 post-training quantization method that quantizes each linear layer independently using online activation transforms and Hessian-aware refinement, reducing cost while preserving accuracy across language and diffusion models.</details>|Lorenz K. Muller et.al.|[2611.10649v2](http://arxiv.org/abs/2611.10649v2)|[link](https://github.com/huawei-csl/MACaQ)|
-|**2026-11-06**|**AutoEMatic: Runtime-Adaptive Mixed-Precision LLM Inference via Automatic Exponent-Mantissa Refinement**|Akshat Ramachandran et.al.|[2611.10165v1](http://arxiv.org/abs/2611.10165v1)|-|
