@@ -1,6 +1,9 @@
 ### Robot Safety
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-11**|**Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications**|Yibo Zhang et.al.|[2612.18953v1](http://arxiv.org/abs/2612.18953v1)|-|
+|**2026-12-08**|**CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs**|Zijian Zhang et.al.|[2612.13899v1](http://arxiv.org/abs/2612.13899v1)|-|
+|**2026-12-04**|**Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks**|Sunggun Lee et.al.|[2612.08233v1](http://arxiv.org/abs/2612.08233v1)|-|
 |**2026-12-04**|**Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety**|Jonas Kiemel et.al.|[2612.06981v1](http://arxiv.org/abs/2612.06981v1)|-|
 |**2026-11-23**|**Trustworthy agentic lunar robotics: safety-constrained contingent planning with a foundation-model planner**|Bingqi Huang et.al.|[2611.30179v1](http://arxiv.org/abs/2611.30179v1)|-|
 |**2026-11-18**|**Assessing Vision-Language Models for Early Prediction of Unsafe Situations in Robotics**|Muhammad Farooq et.al.|[2611.24146v1](http://arxiv.org/abs/2611.24146v1)|-|
@@ -28,7 +31,4 @@
 |**2026-03-26**|**ThermoAct:Thermal-Aware Vision-Language-Action Models for Robotic Perception and Decision-Making**|Young-Chae Son et.al.|[2603.25044v3](http://arxiv.org/abs/2603.25044v3)|-|
 |**2026-03-24**|**Learning Safe-Stoppability Monitors for Humanoid Robots**|Yifan Sun et.al.|[2603.22703v1](http://arxiv.org/abs/2603.22703v1)|-|
 |**2026-03-07**|**Is Your Safe Controller Actually Safe? A Critical Review of CBF Tautologies and Hidden Assumptions**|Taekyung Kim et.al.|[2603.06954v2](http://arxiv.org/abs/2603.06954v2)|-|
-|**2026-02-26**|**Refining Almost-Safe Value Functions on the Fly**|Sander Tonkens et.al.|[2602.23478v1](http://arxiv.org/abs/2602.23478v1)|-|
-|**2026-02-20**|**Role-Adaptive Collaborative Formation Planning for Team of Quadruped Robots in Cluttered Environments**|Magnus Norén et.al.|[2602.18260v1](http://arxiv.org/abs/2602.18260v1)|-|
-|**2026-02-12**|**Scene2Demo: Self-Evolving Embodied Data Generation via Object-Action Graph**|Xiang Liu et.al.|[2602.12065v3](http://arxiv.org/abs/2602.12065v3)|-|
 
