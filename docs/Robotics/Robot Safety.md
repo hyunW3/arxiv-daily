@@ -1,6 +1,7 @@
 ### Robot Safety
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-15**|**GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance**|Trong-Thang Pham et.al.|[2612.23479v1](http://arxiv.org/abs/2612.23479v1)|-|
 |**2026-12-11**|**Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications**|Yibo Zhang et.al.|[2612.18953v1](http://arxiv.org/abs/2612.18953v1)|-|
 |**2026-12-08**|**CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs**|Zijian Zhang et.al.|[2612.13899v1](http://arxiv.org/abs/2612.13899v1)|-|
 |**2026-12-04**|**Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks**|Sunggun Lee et.al.|[2612.08233v1](http://arxiv.org/abs/2612.08233v1)|-|
@@ -30,5 +31,4 @@
 |**2026-04-07**|**Pre-Execution Safety Gate & Task Safety Contracts for LLM-Controlled Robot Systems**|Ike Obi et.al.|[2604.05427v1](http://arxiv.org/abs/2604.05427v1)|-|
 |**2026-03-26**|**ThermoAct:Thermal-Aware Vision-Language-Action Models for Robotic Perception and Decision-Making**|Young-Chae Son et.al.|[2603.25044v3](http://arxiv.org/abs/2603.25044v3)|-|
 |**2026-03-24**|**Learning Safe-Stoppability Monitors for Humanoid Robots**|Yifan Sun et.al.|[2603.22703v1](http://arxiv.org/abs/2603.22703v1)|-|
-|**2026-03-07**|**Is Your Safe Controller Actually Safe? A Critical Review of CBF Tautologies and Hidden Assumptions**|Taekyung Kim et.al.|[2603.06954v2](http://arxiv.org/abs/2603.06954v2)|-|
 

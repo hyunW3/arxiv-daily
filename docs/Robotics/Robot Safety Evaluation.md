@@ -1,6 +1,7 @@
 ### Robot Safety Evaluation
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-15**|**Refusal Displacement: Open Questions in Measuring Cross-System AI Harm While Protecting Children's Privacy**|G. Jake Chanenson et.al.|[2612.24138v1](http://arxiv.org/abs/2612.24138v1)|-|
 |**2026-11-30**|**Directional Kinetic Energy Limitation for Safe and Effective Physical Human-Robot Interaction**|Riccardo Zanella et.al.|[2611.41549v2](http://arxiv.org/abs/2611.41549v2)|-|
 |**2026-11-03**|**From Roadside Sensing to Risk-Informed Safety Control: Surrogate Safety Measures as a Cyber-Physical Interface**|Salsabil Salah et.al.|[2611.04988v1](http://arxiv.org/abs/2611.04988v1)|-|
 |**2026-10-13**|**Which Trajectory Is Safer? Combining Rule and Learning for Safety Evaluation**|Xuewen Luo et.al.|[2610.17806v1](http://arxiv.org/abs/2610.17806v1)|[link](https://github.com/Xuewen2025/safety-evaluation)|
@@ -30,5 +31,4 @@
 |**2026-05-27**|**DRIFT: Driving Risk Inference via Field Transmission for Human-like Autonomous Driving**|Zian Wang et.al.|[2605.27964v1](http://arxiv.org/abs/2605.27964v1)|-|
 |**2026-05-26**|**Efficient Safety Benchmarking via Item Response Theory**|Fabio Spagliardi et.al.|[2606.20626v2](http://arxiv.org/abs/2606.20626v2)|-|
 |**2026-05-20**|**Distill to Think, Foresee to Act: Cognitive-Physical Reinforcement Learning for Autonomous Driving**|Yang Wu et.al.|[2605.21139v5](http://arxiv.org/abs/2605.21139v5)|-|
-|**2026-05-12**|**SafeManip: A Property-Driven Benchmark for Temporal Safety Evaluation in Robotic Manipulation**|Chengyue Huang et.al.|[2605.12386v3](http://arxiv.org/abs/2605.12386v3)|-|
 

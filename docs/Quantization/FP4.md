@@ -1,11 +1,21 @@
 ### FP4
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
-|**2026-12-11**|**Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL**|Lejs Behric et.al.|[2612.18291v1](http://arxiv.org/abs/2612.18291v1)|-|
+|**2026-12-16**|**Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps**|Jongyeop Kim et.al.|[2612.26952v1](http://arxiv.org/abs/2612.26952v1)|[link](https://github.com/IDSLab-SKKU/NADPE)|
+|**2026-12-16**|**PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving**|Hao Yin et.al.|[2612.26609v1](http://arxiv.org/abs/2612.26609v1)|-|
+|**2026-12-16**|**Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation**|Lionel Deng et.al.|[2612.25958v1](http://arxiv.org/abs/2612.25958v1)|[link](https://github.com/DAGroup-PKU/PixVerse-Omni)|
+|**2026-12-15**|**RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer**|Haonan Li et.al.|[2612.24571v2](http://arxiv.org/abs/2612.24571v2)|[link](https://github.com/RH-RunningHub/RH-H3-Infinite)|
+|**2026-12-13**|**TanPPO: 4-Bit Reinforcement Learning for Diffusion Models**|Darius O. Simon et.al.|[2612.20643v1](http://arxiv.org/abs/2612.20643v1)|-|
+|**2026-12-13**|**Fisher-Hessian Based Mixed-Format Quantization**|Yutong Liu et.al.|[2612.20546v1](http://arxiv.org/abs/2612.20546v1)|-|
+|**2026-12-12**|**ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches**|Bosung An et.al.|[2612.20134v1](http://arxiv.org/abs/2612.20134v1)|[link](https://github.com/bosungan/ScaleShift)|
+|**2026-12-12**|**Rescaling Removes Most of the Rounded-Loss Advantage of Training Under NVFP4**|Harvey Dam et.al.|[2612.19886v1](http://arxiv.org/abs/2612.19886v1)|-|
+|**2026-12-11**|<details><summary><b>Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL</b></summary>Reinforcement-learning post-training can be performed end to end in a model's released low-precision format by replacing round-to-nearest weight synchronization with stochastic rounding, matching 16-bit training while reducing memory and increasing decoding speed.</details>|Lejs Behric et.al.|[2612.18291v1](http://arxiv.org/abs/2612.18291v1)|-|
 |**2026-12-11**|**Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?**|Oitijhya Hoque et.al.|[2612.17862v1](http://arxiv.org/abs/2612.17862v1)|-|
 |**2026-12-11**|**Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model**|Divakar Kumar Yadav et.al.|[2612.17856v1](http://arxiv.org/abs/2612.17856v1)|[link](https://github.com/divakar-yadav/qwen4-h100-serving)|
 |**2026-12-10**|**Dual-Column Tensor Parallelism for MoE Inference**|Guancheng Du et.al.|[2612.16928v1](http://arxiv.org/abs/2612.16928v1)|-|
-|**2026-12-09**|**FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs**|Swastik Bhattacharya et.al.|[2612.15379v1](http://arxiv.org/abs/2612.15379v1)|-|
+|**2026-12-09**|**FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs**|Swastik Bhattacharya et.al.|[2612.15379v2](http://arxiv.org/abs/2612.15379v2)|-|
+|**2026-12-09**|**Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving**|John Pezzulli et.al.|[2612.19178v1](http://arxiv.org/abs/2612.19178v1)|-|
+|**2026-12-09**|**Dissecting NVIDIA Blackwell: Tensor Memory And The Limits Of Isolated Kernel Benchmarks**|Y. Li et.al.|[2612.19167v1](http://arxiv.org/abs/2612.19167v1)|-|
 |**2026-12-08**|**Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers**|Jingru Li et.al.|[2612.13017v1](http://arxiv.org/abs/2612.13017v1)|-|
 |**2026-12-08**|**BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores**|Liang Qiao et.al.|[2612.13790v1](http://arxiv.org/abs/2612.13790v1)|-|
 |**2026-12-08**|<details><summary><b>Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving</b></summary>QScientist automatically discovers deployment-specific quantization schemes and co-designs GPU kernels, outperforming state-of-the-art methods across diverse GPU-model pairs.</details>|Jeffrey T. H. Wong et.al.|[2612.12957v1](http://arxiv.org/abs/2612.12957v1)|-|
@@ -21,13 +31,3 @@
 |**2026-11-24**|**JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention**|Yulun Wu et.al.|[2611.33268v1](http://arxiv.org/abs/2611.33268v1)|-|
 |**2026-11-24**|**MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions**|Natalia Frumkin et.al.|[2611.32873v1](http://arxiv.org/abs/2611.32873v1)|-|
 |**2026-11-24**|<details><summary><b>Fix How It Acts, Not How It Thinks: Surgical Fine-Tuning of Frontier LLMs</b></summary>Merge-aware fine-tuning trains LoRA updates on weights rounded to the deployment format, preserving quantization scales and improving agentic coding in BF16 and NVFP4 releases of Nemotron-3.5.</details>|Sandeep Singh Sandha et.al.|[2611.32064v1](http://arxiv.org/abs/2611.32064v1)|-|
-|**2026-11-24**|**DeCo-Attention: Decompose to Compensate for Low-Precision Attention**|Yuhang He et.al.|[2611.32035v1](http://arxiv.org/abs/2611.32035v1)|-|
-|**2026-11-23**|**Is 4 Bits Enough for EEG Sleep Staging? A Subject-Level Benchmark of MXFP4, NVFP4 and FP8**|Emese Batizi et.al.|[2611.31436v1](http://arxiv.org/abs/2611.31436v1)|-|
-|**2026-11-23**|<details><summary><b>Faster than FP8 Without FP4 Hardware: 4-bit KV-Cache Decoding on Hopper GPUs</b></summary>A 4-bit KV cache decode kernel for Hopper GPUs can outperform FP8 serving kernels by overlapping decoding and loading, increasing speed and cache capacity while maintaining acceptable accuracy.</details>|Jian Zhang et.al.|[2611.30027v3](http://arxiv.org/abs/2611.30027v3)|[link](https://github.com/thomaszhang2661/kv4-hopper)|
-|**2026-11-21**|**SANA-Robot: Efficient World Action Model with Hybrid Memory**|Yuyang Zhao et.al.|[2611.28943v1](http://arxiv.org/abs/2611.28943v1)|-|
-|**2026-11-19**|**CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache**|Junyi Luo et.al.|[2611.26857v1](http://arxiv.org/abs/2611.26857v1)|-|
-|**2026-11-19**|<details><summary><b>Beam Model Technical Report</b></summary>Beam is a sparse Mixture-of-Experts language model optimized for coding, reasoning, and agentic workloads, using large-scale asynchronous reinforcement learning, long-context midtraining, quantization, and speculative decoding to deliver strong reasoning and safety with efficient inference.</details>| Reflection Team et.al.|[2611.26358v1](http://arxiv.org/abs/2611.26358v1)|[link](https://github.com/reflection-oss/cookbook)|
-|**2026-11-19**|**AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling**|Zechun Zhou et.al.|[2611.26106v1](http://arxiv.org/abs/2611.26106v1)|-|
-|**2026-11-19**|**VR-SparseQuant: Accurate FP4 Quantization with 2:4 Sparsity on Vera Rubin**|Samir Khaki et.al.|[2611.25717v1](http://arxiv.org/abs/2611.25717v1)|-|
-|**2026-11-18**|**Hardware Acceleration of Vision-Language-Action Models with Weight Precision Rising over the Flow Steps**|Robin Geens et.al.|[2611.24234v1](http://arxiv.org/abs/2611.24234v1)|-|
-|**2026-11-18**|**NarrowSpec: Draft Hidden Width Need Not Match the Target in Speculative Decoding**|Alagappan Valliappan et.al.|[2611.23835v1](http://arxiv.org/abs/2611.23835v1)|-|
