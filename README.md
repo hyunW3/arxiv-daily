@@ -1,5 +1,5 @@
 # arxiv-daily
- Automated deployment @ 2026-12-21 11:46:37 Asia/Seoul
+ Automated deployment @ 2026-12-28 12:29:20 Asia/Seoul
 > Welcome to contribute! Add your topics and keywords in [`topic.yml`](https://github.com/hyunW3/arxiv-daily/blob/main/database/topic.yml).
 > You can also view historical data through the [storage](https://github.com/hyunW3/arxiv-daily/tree/main/database/storage).
 
@@ -93,6 +93,7 @@
 ### Byte-Level Language Models
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
+|**2026-12-21**|**TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level**|Junhong Liang et.al.|[2612.35311v1](http://arxiv.org/abs/2612.35311v1)|[link](https://github.com/tofu-tokenizer-map/tofu-tokenizer-map.github.io)|
 |**2026-11-10**|**When does text encoding matter for language modeling?**|Eugene Jang et.al.|[2611.14459v1](http://arxiv.org/abs/2611.14459v1)|-|
 |**2026-11-09**|**Byzantine-Robust Muon: Resilient Momentum Orthogonalization for Distributed Learning**|Grigory Malinovsky et.al.|[2611.13137v1](http://arxiv.org/abs/2611.13137v1)|-|
 |**2026-11-03**|<details><summary><b>Going Deeper With Memories</b></summary>DeepMem is a causal multiscale byte-level architecture that uses invertible subband transforms and fast weight memory to compress sequences for efficient reasoning while preserving exact byte identity via lossless carriers and attention-based super-resolution decoding.</details>|Afshin Khadangi et.al.|[2611.05255v1](http://arxiv.org/abs/2611.05255v1)|[link](https://github.com/akhadangi/deepmem)|
@@ -110,7 +111,7 @@
 |**2026-05-08**|<details><summary><b>Fast Byte Latent Transformer</b></summary>Byte-level language models overcome slow autoregressive generation through diffusion-based parallel processing and speculative decoding techniques that improve both speed and quality.</details>|Julie Kallini et.al.|[2605.08044v1](http://arxiv.org/abs/2605.08044v1)|-|
 |**2026-05-04**|<details><summary><b>Semantic Ordered Statistics Decoding</b></summary>Sem-OSD integrates a byte-level language model into ordered statistics decoding to improve error correction for byte-streamed sources across AWGN and burst-error channels.</details>|Chentao Yue et.al.|[2605.02296v1](http://arxiv.org/abs/2605.02296v1)|-|
 |**2026-02-20**|**Learning Long-Range Dependencies with Temporal Predictive Coding**|Tom Potter et.al.|[2602.18131v2](http://arxiv.org/abs/2602.18131v2)|-|
-|**2026-01-30**|<details><summary><b>Elastic Spectral State Space Models for Train-Once Budgeted Inference</b></summary>Elastic Spectral State Space Models enable a single trained sequence model to be truncated across varying computational budgets via spectral approximation, yielding stable quality-cost trade-offs.</details>|Dachuan Song et.al.|[2601.22488v4](http://arxiv.org/abs/2601.22488v4)|[link](https://github.com/GMU-MICO/ES-SSM)|
+|**2026-01-30**|<details><summary><b>Elastic Spectral State Space Models for Train-Once Budgeted Inference</b></summary>Elastic Spectral State Space Models enable a single trained sequence model to be truncated across varying computational budgets via spectral approximation, yielding stable quality-cost trade-offs.</details>|Dachuan Song et.al.|[2601.22488v5](http://arxiv.org/abs/2601.22488v5)|[link](https://github.com/GMU-MICO/ES-SSM)|
 |**2025-12-17**|<details><summary><b>Bolmo: Byteifying the Next Generation of Language Models</b></summary>Bolmo, a family of competitive byte-level language models, is trained by converting existing subword-level models, overcoming character understanding and efficiency limitations while achieving performance comparable to subword models.</details>|Benjamin Minixhofer et.al.|[2512.15586v2](http://arxiv.org/abs/2512.15586v2)|[link](https://github.com/allenai/bolmo-core)|
 |**2025-08-07**|**H-Net++: Hierarchical Dynamic Chunking for Tokenizer-Free Language Modelling in Morphologically-Rich Languages**|Mehrdad Zakershahrak et.al.|[2508.05628v1](http://arxiv.org/abs/2508.05628v1)|-|
 |**2025-07-17**|**Synergy: End-to-end Concept Model**|Keli Zheng et.al.|[2507.12769v1](http://arxiv.org/abs/2507.12769v1)|-|
@@ -125,43 +126,55 @@
 ### Information Retrieval
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
-|**2026-12-18**|**KNIT: Recovering the Passage That Top-k Truncation Cuts**|Zongye Lyu et.al.|[2612.30020v1](http://arxiv.org/abs/2612.30020v1)|-|
-|**2026-12-18**|**Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos**|Xuhang Shi et.al.|[2612.29983v1](http://arxiv.org/abs/2612.29983v1)|-|
-|**2026-12-18**|**TRIM: Training-Free Retrieval from Intermediate Model States**|Runpu Wang et.al.|[2612.29933v1](http://arxiv.org/abs/2612.29933v1)|-|
-|**2026-12-18**|**Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead**|Kairan Zhang et.al.|[2612.29876v1](http://arxiv.org/abs/2612.29876v1)|-|
-|**2026-12-17**|**Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy**|Madhulatha Mandarapu et.al.|[2612.29724v1](http://arxiv.org/abs/2612.29724v1)|[link](https://github.com/samyama-ai/samyama-graph)|
-|**2026-12-17**|**Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer**|Yuxi Huang et.al.|[2612.29601v1](http://arxiv.org/abs/2612.29601v1)|[link](https://github.com/yxhuang-Jade/DEGET)|
-|**2026-12-17**|**On Post-Hoc Dimensionality Reduction of Text Embeddings**|Konstantinos Kalyfommatos et.al.|[2612.29450v1](http://arxiv.org/abs/2612.29450v1)|-|
-|**2026-12-17**|**TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery**|Jiawei Wang et.al.|[2612.29210v1](http://arxiv.org/abs/2612.29210v1)|-|
-|**2026-12-17**|<details><summary><b>ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</b></summary>ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.</details>|Zhixuan Liu et.al.|[2612.29160v1](http://arxiv.org/abs/2612.29160v1)|[link](https://github.com/DAGroup-PKU/ESPA)|
-|**2026-12-17**|**Quantifying Modality Contribution in Continuous User Memory**|Yurii Laba et.al.|[2612.29118v1](http://arxiv.org/abs/2612.29118v1)|-|
-|**2026-12-17**|**From Relevance to Utility: Yuanbao Search for LLM Agents**|Yu Lu et.al.|[2612.29115v1](http://arxiv.org/abs/2612.29115v1)|-|
-|**2026-12-17**|**J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking**|Minghan Li et.al.|[2612.29110v1](http://arxiv.org/abs/2612.29110v1)|-|
-|**2026-12-17**|**Gettier strikes again: A benchmark for event-centric multi-video claim verification**|Tyler Skow et.al.|[2612.28950v1](http://arxiv.org/abs/2612.28950v1)|-|
-|**2026-12-17**|**User Satisfaction Prediction in the Era of AI-Generated Summaries at NAVER**|Jina Lee et.al.|[2612.28886v1](http://arxiv.org/abs/2612.28886v1)|-|
-|**2026-12-17**|**How access assignments shape audits of protected vector search**|Sergei Kurilenko et.al.|[2612.28824v1](http://arxiv.org/abs/2612.28824v1)|-|
-|**2026-12-17**|<details><summary><b>FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation</b></summary>FaithProfile-Bench evaluates whether natural-language user profiles in LLM-based recommender systems are faithful to user histories, distinguishing static descriptive from dynamic temporal faithfulness and introducing a counterfactual temporal evaluator that detects temporal errors by comparing profiles under reversed histories.</details>|Xiao Chen et.al.|[2612.28814v1](http://arxiv.org/abs/2612.28814v1)|[link](https://github.com/ShawnChenn/FaithProfileBench)|
-|**2026-12-17**|**FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search**|Kejing Lu et.al.|[2612.28755v1](http://arxiv.org/abs/2612.28755v1)|[link](https://github.com/KejingLu-810/flowshard)|
-|**2026-12-17**|**Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective**|Yu Wang et.al.|[2612.28748v1](http://arxiv.org/abs/2612.28748v1)|[link](https://github.com/wangyu0627/MemOPSD)|
-|**2026-12-17**|**LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools**|Siqi Mai et.al.|[2612.28703v1](http://arxiv.org/abs/2612.28703v1)|[link](https://github.com/lexmount/webstone)|
-|**2026-12-17**|**What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026**|Keisuke Watanabe et.al.|[2612.28568v1](http://arxiv.org/abs/2612.28568v1)|-|
-|**2026-12-17**|**Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation**|Yijie Zhang et.al.|[2612.28530v1](http://arxiv.org/abs/2612.28530v1)|-|
-|**2026-12-17**|**QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation**|Mónica Sánchez-Bellido et.al.|[2612.28510v1](http://arxiv.org/abs/2612.28510v1)|-|
-|**2026-12-17**|**Already Compressed: A Study of Projection Heads and Index Compression in Visual Late-Interaction Retrieval**|Michal Průšek et.al.|[2612.28349v1](http://arxiv.org/abs/2612.28349v1)|[link](https://github.com/michalprusek/Compression)|
-|**2026-12-17**|**WeLA: Everything as Evidence for Local Personal Agents**|Zhiqiang Yuan et.al.|[2612.28175v1](http://arxiv.org/abs/2612.28175v1)|-|
-|**2026-12-17**|**Consensus-Anchored Expansion for Noise-Resilient Re-ranking**|Nischal Subedi et.al.|[2612.27849v1](http://arxiv.org/abs/2612.27849v1)|[link](https://github.com/Nischal1011/agrerank-retrieval)|
-|**2026-12-17**|**BevoDB: Subsecond Private Information Retrieval on Multi-Terabyte Databases Without GPUs or Client Hints**|Nitin Mathai et.al.|[2612.27817v1](http://arxiv.org/abs/2612.27817v1)|-|
-|**2026-12-17**|**Query-Aware Truncation and Evidence Recall for Long Inputs**|Engin Deniz Dogu et.al.|[2612.27807v1](http://arxiv.org/abs/2612.27807v1)|[link](https://github.com/engindenizdogu/query-aware-truncation)|
-|**2026-12-17**|**Joint Argument Identification and Causal Relation Classification for Discourse Causality Extraction**|Ken Yano et.al.|[2612.27722v1](http://arxiv.org/abs/2612.27722v1)|-|
-|**2026-12-17**|**SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews**|Yuki Kataoka et.al.|[2612.27714v1](http://arxiv.org/abs/2612.27714v1)|[link](https://github.com/youkiti/sr-data-extraction-plugin)|
-|**2026-12-16**|**Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation**|Diego Correa da Silva et.al.|[2612.27576v1](http://arxiv.org/abs/2612.27576v1)|-|
+|**2026-12-24**|**Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation**|Fengshi Zhang et.al.|[2612.41137v1](http://arxiv.org/abs/2612.41137v1)|-|
+|**2026-12-24**|**Clarification Timing under a Fixed Search Budget**|Zhimei Chen et.al.|[2612.41080v1](http://arxiv.org/abs/2612.41080v1)|-|
+|**2026-12-24**|**SARAF: Review-guided Sequence Augmentation with Reasoning and AI Feedback**|Zixuan Li et.al.|[2612.40880v1](http://arxiv.org/abs/2612.40880v1)|-|
+|**2026-12-24**|**The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search**|Ganglin Bao et.al.|[2612.40698v1](http://arxiv.org/abs/2612.40698v1)|-|
+|**2026-12-24**|**Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory**|Taiwu Yao et.al.|[2612.40671v1](http://arxiv.org/abs/2612.40671v1)|-|
+|**2026-12-24**|**Generalizable Generative Recommendation with Relationship-Aware Code Indices**|Jujia Zhao et.al.|[2612.40566v1](http://arxiv.org/abs/2612.40566v1)|-|
+|**2026-12-24**|**Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale**|Anantharaman Janakiraman et.al.|[2612.40372v1](http://arxiv.org/abs/2612.40372v1)|-|
+|**2026-12-24**|**Beezy: A Hybrid DNA Storage Architecture for Strand Order Recovery**|Guanjin Qu et.al.|[2612.40309v1](http://arxiv.org/abs/2612.40309v1)|-|
+|**2026-12-24**|**GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine**|Yeongji Noh et.al.|[2612.40121v1](http://arxiv.org/abs/2612.40121v1)|-|
+|**2026-12-24**|**Exploring the Patent Landscape of Data Center Power Technologies Using LLMs**|Jaiwin Mehta et.al.|[2612.40118v1](http://arxiv.org/abs/2612.40118v1)|-|
+|**2026-12-23**|**Grounded Entity-Attribute-Value Extraction from Operational Documents**|Yasmin Salehi et.al.|[2612.39997v1](http://arxiv.org/abs/2612.39997v1)|-|
+|**2026-12-23**|**TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search**|Subhadip Maji et.al.|[2612.39876v1](http://arxiv.org/abs/2612.39876v1)|-|
+|**2026-12-23**|**The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer**|Talal Ashraf Butt et.al.|[2612.39682v1](http://arxiv.org/abs/2612.39682v1)|-|
+|**2026-12-23**|**Defending Digital Democracy: Mitigating Redundancy Attacks in Voting Advice Applications**|Damien Berriaud et.al.|[2612.39555v1](http://arxiv.org/abs/2612.39555v1)|-|
+|**2026-12-23**|**Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits**|Lorenz Wendlinger et.al.|[2612.39298v1](http://arxiv.org/abs/2612.39298v1)|[link](https://github.com/wendli01/p2026-retrieval-quant)|
+|**2026-12-23**|**Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials**|Joshua Oehms et.al.|[2612.39258v1](http://arxiv.org/abs/2612.39258v1)|-|
+|**2026-12-23**|**From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval**|Ao Zhou et.al.|[2612.39255v2](http://arxiv.org/abs/2612.39255v2)|[link](https://github.com/CquptZA/QCR)|
+|**2026-12-23**|**Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG**|Tendai Mukande et.al.|[2612.39079v1](http://arxiv.org/abs/2612.39079v1)|-|
+|**2026-12-23**|**When Combining Sources Improves Estimation but Hurts Retrieval**|Anuar Aimoldin et.al.|[2612.39071v1](http://arxiv.org/abs/2612.39071v1)|-|
+|**2026-12-23**|**DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation**|Andrew Brown et.al.|[2612.38955v1](http://arxiv.org/abs/2612.38955v1)|-|
+|**2026-12-23**|<details><summary><b>The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades</b></summary>A content-decoupled training objective and STARGate improve authorship embeddings by making them content-robust and style-invariant while avoiding style erosion, achieving leading authorship and content-conflict AUC on held-out authors and STEB.</details>|Javier Huertas-Tato et.al.|[2612.38836v1](http://arxiv.org/abs/2612.38836v1)|-|
+|**2026-12-23**|**Revision-Adaptive Patent Classification: Assigning Newly Introduced IPC Symbols without Task-Specific Retraining**|I-Lin Ho et.al.|[2612.38698v1](http://arxiv.org/abs/2612.38698v1)|-|
+|**2026-12-23**|**EviCompose: Budget-Constrained Evidence Composition for Weak-Signal Risk Discovery over Long-Span, Cross-Session Histories**|Xin Chen et.al.|[2612.38643v1](http://arxiv.org/abs/2612.38643v1)|-|
+|**2026-12-23**|**When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search**|Takumi Yamaguchi et.al.|[2612.38552v1](http://arxiv.org/abs/2612.38552v1)|-|
+|**2026-12-23**|**Right Paper, Wrong Answer: Evidence Use and Computational Intelligence in Scientific Question Answering**|Vanessander De Matos Muinge et.al.|[2612.38531v1](http://arxiv.org/abs/2612.38531v1)|-|
+|**2026-12-23**|**Adaptive Calibration for Reliable Recommendations**|Nitin Bisht et.al.|[2612.38501v1](http://arxiv.org/abs/2612.38501v1)|-|
+|**2026-12-23**|**PUCS MinHash: Product-Union Consistent Sampling for Product Jaccard Similarity Estimation**|Raja Sunkara et.al.|[2612.38366v1](http://arxiv.org/abs/2612.38366v1)|-|
+|**2026-12-23**|**Do Recommender Systems Serve Users with Accessibility Needs? Introducing the AccessRec Benchmark**|Van Quoc Chuong Nguyen et.al.|[2612.38365v1](http://arxiv.org/abs/2612.38365v1)|-|
+|**2026-12-23**|**Composed Document Image Retrieval via Edit-Localized Patch Prediction**|Samyak Rawlekar et.al.|[2612.38339v1](http://arxiv.org/abs/2612.38339v1)|-|
+|**2026-12-23**|**Overview of the NTCIR-19 R2C2 (RAG Responses: Confident and Correct?) Task**|Sijie Tao et.al.|[2612.38304v1](http://arxiv.org/abs/2612.38304v1)|-|
 
 ## Quantization
 
 ### FP4
 |Publish Date|Title|Authors|PDF|Code|
 | :---: | :---: | :---: | :---: | :---: |
-|**2026-12-16**|**Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps**|Jongyeop Kim et.al.|[2612.26952v1](http://arxiv.org/abs/2612.26952v1)|[link](https://github.com/IDSLab-SKKU/NADPE)|
+|**2026-12-24**|<details><summary><b>Nesterov Policy Optimization</b></summary>Nesterov Policy Optimization, an off-policy reinforcement learning algorithm using a Nesterov-updated anchor policy, stabilizes training from stale and mismatched rollouts, improving task accuracy while preserving general-text perplexity in large language models.</details>|Yuzhong Zhao et.al.|[2612.41057v1](http://arxiv.org/abs/2612.41057v1)|[link](https://github.com/callsys/NPO)|
+|**2026-12-24**|**SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue**|José Carlos García Ortega et.al.|[2612.40932v1](http://arxiv.org/abs/2612.40932v1)|-|
+|**2026-12-24**|**How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips**|Keyao Zhang et.al.|[2612.40897v1](http://arxiv.org/abs/2612.40897v1)|[link](https://github.com/z2512690268/allint4_kit)|
+|**2026-12-23**|**TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving**|Jiaxiang Zou et.al.|[2612.39491v1](http://arxiv.org/abs/2612.39491v1)|[link](https://github.com/CLab-HKUST-GZ/atc26-tensorbridge)|
+|**2026-12-23**|**SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution**|Ting Liu et.al.|[2612.38845v1](http://arxiv.org/abs/2612.38845v1)|-|
+|**2026-12-23**|**EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems**|Shaivi Nandi et.al.|[2612.38323v1](http://arxiv.org/abs/2612.38323v1)|-|
+|**2026-12-21**|**Statistical and numerical precision for scaling classical IQP training on GPUs**|Oriol Balló-Gimbernat et.al.|[2612.35464v1](http://arxiv.org/abs/2612.35464v1)|-|
+|**2026-12-21**|**INT4 Is All You Need: A Unified Theory of Computing**|Keyao Zhang et.al.|[2612.34098v3](http://arxiv.org/abs/2612.34098v3)|[link](https://github.com/z2512690268/allint4_kit)|
+|**2026-12-19**|**Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference**|Michael Gschwind et.al.|[2612.32537v1](http://arxiv.org/abs/2612.32537v1)|-|
+|**2026-12-19**|**Privacy Has Memory: Cross-Step Numerical State Leakage in Mixed-Precision Differentially Private Training**|Daniel Commey et.al.|[2612.32043v1](http://arxiv.org/abs/2612.32043v1)|-|
+|**2026-12-18**|**FALQON-AMP: Noise Injection for Automatic MXFP8/NVFP4 Mixed-Precision in Fused LoRA**|Myeonghwan Ahn et.al.|[2612.30441v1](http://arxiv.org/abs/2612.30441v1)|-|
+|**2026-12-18**|**MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention**|Xiangzhong Ye et.al.|[2612.30315v1](http://arxiv.org/abs/2612.30315v1)|-|
+|**2026-12-16**|<details><summary><b>Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps</b></summary>Low-precision LLM inference differs across GPU architectures because implementation-defined MMA accumulation causes deterministic score discrepancies, and specifying accumulation semantics enables bit-exact cross-platform emulation and more efficient hardware design.</details>|Jongyeop Kim et.al.|[2612.26952v1](http://arxiv.org/abs/2612.26952v1)|[link](https://github.com/IDSLab-SKKU/NADPE)|
 |**2026-12-16**|**PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving**|Hao Yin et.al.|[2612.26609v1](http://arxiv.org/abs/2612.26609v1)|-|
 |**2026-12-16**|**Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation**|Lionel Deng et.al.|[2612.25958v1](http://arxiv.org/abs/2612.25958v1)|[link](https://github.com/DAGroup-PKU/PixVerse-Omni)|
 |**2026-12-15**|**RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer**|Haonan Li et.al.|[2612.24571v2](http://arxiv.org/abs/2612.24571v2)|[link](https://github.com/RH-RunningHub/RH-H3-Infinite)|
@@ -179,15 +192,3 @@
 |**2026-12-08**|**Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers**|Jingru Li et.al.|[2612.13017v1](http://arxiv.org/abs/2612.13017v1)|-|
 |**2026-12-08**|**BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores**|Liang Qiao et.al.|[2612.13790v1](http://arxiv.org/abs/2612.13790v1)|-|
 |**2026-12-08**|<details><summary><b>Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving</b></summary>QScientist automatically discovers deployment-specific quantization schemes and co-designs GPU kernels, outperforming state-of-the-art methods across diverse GPU-model pairs.</details>|Jeffrey T. H. Wong et.al.|[2612.12957v1](http://arxiv.org/abs/2612.12957v1)|-|
-|**2026-12-07**|**PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks**|Marina Neseem et.al.|[2612.11878v1](http://arxiv.org/abs/2612.11878v1)|-|
-|**2026-12-03**|**CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization**|Hongyaoxing Gu et.al.|[2612.04850v2](http://arxiv.org/abs/2612.04850v2)|-|
-|**2026-12-01**|**Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning**|Runguo Li et.al.|[2612.02058v2](http://arxiv.org/abs/2612.02058v2)|-|
-|**2026-12-01**|**NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes**|Deepali Kulkarni et.al.|[2612.01198v1](http://arxiv.org/abs/2612.01198v1)|-|
-|**2026-11-28**|**ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models**|Yingwei Song et.al.|[2611.39144v1](http://arxiv.org/abs/2611.39144v1)|[link](https://github.com/wrencanfly/ZenMargin)|
-|**2026-11-28**|**Reducing Memory Traffic in FP4 LLM Training**|Chandra Sekhar Mummidi et.al.|[2611.39032v1](http://arxiv.org/abs/2611.39032v1)|-|
-|**2026-11-26**|**Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs**|Chengxi Liao et.al.|[2612.04377v1](http://arxiv.org/abs/2612.04377v1)|-|
-|**2026-11-26**|**A-Train: Agentic End-to-End Optimization for Efficient ML Training**|Hao Mark Chen et.al.|[2611.35680v1](http://arxiv.org/abs/2611.35680v1)|-|
-|**2026-11-25**|**ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion**|Yingwei Song et.al.|[2611.35314v1](http://arxiv.org/abs/2611.35314v1)|[link](https://github.com/wrencanfly/ZenAttention)|
-|**2026-11-24**|**JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention**|Yulun Wu et.al.|[2611.33268v1](http://arxiv.org/abs/2611.33268v1)|-|
-|**2026-11-24**|**MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions**|Natalia Frumkin et.al.|[2611.32873v1](http://arxiv.org/abs/2611.32873v1)|-|
-|**2026-11-24**|<details><summary><b>Fix How It Acts, Not How It Thinks: Surgical Fine-Tuning of Frontier LLMs</b></summary>Merge-aware fine-tuning trains LoRA updates on weights rounded to the deployment format, preserving quantization scales and improving agentic coding in BF16 and NVFP4 releases of Nemotron-3.5.</details>|Sandeep Singh Sandha et.al.|[2611.32064v1](http://arxiv.org/abs/2611.32064v1)|-|

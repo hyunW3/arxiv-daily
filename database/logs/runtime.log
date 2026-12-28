@@ -28468,3 +28468,9 @@ expected <block end>, but found '<block mapping start>'
 2026-12-21 11:46:32.156 +09:00 | SUCCESS  | __main__:parse:220 - handle [4/6] | topic=`LLM` subtopic=`Byte-Level Language Models` papers=28
 2026-12-21 11:46:34.916 +09:00 | SUCCESS  | __main__:parse:220 - handle [5/6] | topic=`LLM` subtopic=`Information Retrieval` papers=30
 2026-12-21 11:46:37.844 +09:00 | SUCCESS  | __main__:parse:220 - handle [6/6] | topic=`Quantization` subtopic=`FP4` papers=30
+2026-12-28 12:29:18.401 +09:00 | SUCCESS  | __main__:parse:220 - handle [1/6] | topic=`Robotics` subtopic=`Robot Safety` papers=30
+2026-12-28 12:29:18.574 +09:00 | SUCCESS  | __main__:parse:220 - handle [2/6] | topic=`Robotics` subtopic=`Obstacle-Conditioned Safe Motion` papers=11
+2026-12-28 12:29:18.986 +09:00 | SUCCESS  | __main__:parse:220 - handle [3/6] | topic=`Robotics` subtopic=`Robot Safety Evaluation` papers=30
+2026-12-28 12:29:19.490 +09:00 | SUCCESS  | __main__:parse:220 - handle [4/6] | topic=`LLM` subtopic=`Byte-Level Language Models` papers=29
+2026-12-28 12:29:19.909 +09:00 | SUCCESS  | __main__:parse:220 - handle [5/6] | topic=`LLM` subtopic=`Information Retrieval` papers=30
+2026-12-28 12:29:20.370 +09:00 | SUCCESS  | __main__:parse:220 - handle [6/6] | topic=`Quantization` subtopic=`FP4` papers=30
